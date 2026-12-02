@@ -1,4 +1,5 @@
 // Polarity Panic — the hand-in program (Node 22, standard library only).
+// Re-authored 2026-12-02 in two passes; game logic unchanged.
 // The game is plain static files under game/ that a desktop browser loads
 // offline (game/index.html and its ES modules, no library, no network
 // request). This program copies game/ and screenshots/ from beside this
